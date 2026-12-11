@@ -2012,3 +2012,26 @@ body {
   .bp-ribbon { font-size: 1.1rem; }
   .bp-tag { font-size: 1.15rem; }
 }
+
+/* Fotos de uniformes */
+.uni-figs {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: .4rem;
+  height: 260px;
+  padding: .8rem .6rem;
+  margin-bottom: .8rem;
+  border-radius: 20px;
+  background: #fff;
+}
+.uni-figs img { height: 100%; width: auto; max-width: 50%; object-fit: contain; }
+.uni-figs-one { align-items: center; }
+.uni-figs-one img { height: auto; max-height: 100%; max-width: 100%; }
+
+.btn-ig {
+  background: linear-gradient(45deg, #f58529, #dd2a7b 50%, #8134af);
+  color: #fff;
+  box-shadow: 0 10px 24px rgba(221,42,123,.3);
+}
+.btn-ig:hover { box-shadow: 0 12px 28px rgba(221,42,123,.42); }
