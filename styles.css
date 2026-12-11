@@ -1595,7 +1595,7 @@ body {
 .bro-intro { background: linear-gradient(180deg, #fffaf0 0%, #fff 100%); }
 .bro-intro-grid {
   display: grid;
-  grid-template-columns: minmax(240px, 360px) 1fr;
+  grid-template-columns: minmax(0, 440px) minmax(0, 1fr);
   gap: 2.6rem;
   align-items: center;
 }
@@ -1929,10 +1929,86 @@ body {
 
 @media (max-width: 900px) {
   .bro-intro-grid, .uni-grid, .bro-team-grid { grid-template-columns: 1fr; }
-  .bro-cover, .uni-photo { max-width: 360px; margin: 0 auto; }
   .steam-grid, .lvl-grid { grid-template-columns: repeat(2, 1fr); }
   .svc-grid { grid-template-columns: 1fr; }
 }
 @media (max-width: 600px) {
   .why-grid, .docs-list, .hours-grid, .steam-grid, .lvl-grid { grid-template-columns: 1fr; }
+}
+
+/* Portada del brochure (HTML, sin imagen estirada) */
+.bro-poster {
+  margin: 0;
+  padding: 1.4rem;
+  border-radius: 28px;
+  background: linear-gradient(160deg, #1e4f96 0%, #163a73 60%, #0f2548 100%);
+  color: #fff;
+  box-shadow: var(--shadow-lg);
+}
+.bp-top { display: flex; gap: 1rem; align-items: center; }
+.bp-escudo { width: 96px; height: auto; flex-shrink: 0; filter: drop-shadow(0 6px 12px rgba(0,0,0,.25)); }
+.bp-name { font-family: var(--font-display); line-height: 1.05; font-size: 1rem; color: #cfe3ff; }
+.bp-name b { font-size: 1.45rem; color: #fff; }
+.bp-ribbon {
+  display: inline-block;
+  margin: .5rem 0 .4rem;
+  padding: .3rem 1rem;
+  background: var(--red);
+  border: 2px dashed rgba(255,255,255,.55);
+  border-radius: 10px;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.35rem;
+  letter-spacing: .02em;
+  transform: rotate(-2deg);
+}
+.bp-chip { font-weight: 800; font-size: .82rem; color: var(--yellow); }
+.bp-tag {
+  margin: 1rem 0;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.35rem;
+  line-height: 1.2;
+  color: #fff;
+}
+.bp-photo {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: 18px;
+  border: 4px solid #fff;
+}
+
+/* Uniformes ilustrados */
+.uni-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.2rem;
+}
+.uni-card {
+  border-radius: 26px;
+  padding: 1.4rem 1.3rem 1.5rem;
+  text-align: center;
+  border: 2px solid;
+  box-shadow: var(--shadow-sm);
+  transition: transform .22s;
+}
+.uni-card:hover { transform: translateY(-5px); }
+.uni-svg { width: 100%; max-width: 230px; height: auto; display: block; margin: 0 auto .6rem; }
+.uni-card h3 { font-family: var(--font-display); color: var(--navy); font-size: 1.3rem; }
+.uni-card p { color: var(--muted); font-weight: 600; margin-top: .3rem; }
+.uc-white { background: linear-gradient(180deg, #fff9e0, #fff); border-color: #ffe08a; }
+.uc-navy  { background: linear-gradient(180deg, #e6f7e8, #fff); border-color: #a5dcac; }
+.uc-blue  { background: linear-gradient(180deg, #eaf4ff, #fff); border-color: #b5d6ff; }
+
+@media (max-width: 900px) {
+  .bro-poster { max-width: 480px; margin: 0 auto; width: 100%; }
+  .uni-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 600px) {
+  .uni-cards { grid-template-columns: minmax(0, 1fr); max-width: 380px; margin: 0 auto; }
+  .bp-escudo { width: 76px; }
+  .bp-name b { font-size: 1.2rem; }
+  .bp-ribbon { font-size: 1.1rem; }
+  .bp-tag { font-size: 1.15rem; }
 }
