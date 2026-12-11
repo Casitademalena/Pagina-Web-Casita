@@ -1,0 +1,16 @@
+# Local / tooling
+_gh_*
+_t.txt
+_migrate*
+_shell_test.txt
+*.tmp
+Recursos/_extracted/
+assets/sede/sede-*.jpg
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Original heavy banner (use banner2-web.jpg on site)
+assets/actionbanner/banner2.png
