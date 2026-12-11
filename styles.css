@@ -208,14 +208,25 @@ body {
 .promo-banner {
   display: block;
   width: 100%;
-  background: #fff;
+  background: linear-gradient(180deg, #eaf4ff, #fffdf9);
+  padding: 1rem 1rem;
   line-height: 0;
   overflow: hidden;
 }
 .promo-banner img {
   width: 100%;
+  max-width: 960px;
   height: auto;
+  margin: 0 auto;
   display: block;
+  border-radius: 20px;
+  box-shadow: var(--shadow);
+  transition: transform .2s;
+}
+.promo-banner:hover img { transform: translateY(-2px); }
+@media (max-width: 600px) {
+  .promo-banner { padding: .6rem; }
+  .promo-banner img { border-radius: 12px; }
 }
 
 /* Variante compacta (sí fija 200px): llena el ancho
