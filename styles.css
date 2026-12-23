@@ -893,6 +893,16 @@ body {
   height: min(62vh, 540px);
   object-fit: cover;
 }
+/* Fotos verticales: se ven completas sobre un fondo difuminado de la misma foto */
+.carousel-slide.is-vertical { position: relative; overflow: hidden; }
+.carousel-slide.is-vertical img { position: relative; object-fit: contain; }
+.carousel-slide.is-vertical .carousel-fondo {
+  position: absolute;
+  inset: 0;
+  object-fit: cover;
+  filter: blur(22px) brightness(.8);
+  transform: scale(1.12);
+}
 
 .carousel-controls {
   display: flex;
@@ -902,6 +912,7 @@ body {
   margin-top: 1.1rem;
 }
 .carousel-btn {
+  flex: none;
   width: 48px;
   height: 48px;
   border: 0;
@@ -917,7 +928,7 @@ body {
 }
 .carousel-btn:hover { background: var(--navy); transform: scale(1.1); }
 
-.carousel-dots { display: flex; gap: .4rem; align-items: center; }
+.carousel-dots { display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem; align-items: center; }
 .carousel-dots button {
   width: 10px;
   height: 10px;
@@ -1157,7 +1168,7 @@ body {
   .levels-grid { grid-template-columns: repeat(2, 1fr); }
   .values-grid { grid-template-columns: 1fr; }
 
-  .carousel-slide img { height: max(40vw, 220px); }
+  .carousel-slide img { height: 75vw; }
 
   .wa-float span { display: none; }
   .wa-float { padding: .88rem; }
