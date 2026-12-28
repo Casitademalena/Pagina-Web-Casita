@@ -662,9 +662,7 @@ body {
   border-radius: var(--r-md);
   overflow: hidden;
   box-shadow: var(--shadow-lg);
-  transition: transform .3s;
 }
-.matriculas-poster:hover { transform: scale(1.02) rotate(.4deg); }
 .matriculas-poster img {
   width: 100%;
   max-height: 540px;
