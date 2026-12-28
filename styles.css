@@ -168,6 +168,7 @@ body {
 .nav-g { background: var(--green); }
 .nav-p { background: #d81b60; }
 .nav-r { background: var(--navy); }
+.nav-o { background: #c2410c; }
 .nav-cta {
   background: var(--red) !important;
   box-shadow: 0 6px 16px rgba(229,57,53,.28);
@@ -1120,6 +1121,14 @@ body {
     min-height: unset;
   }
   .linea-dot { width: 12px; height: 12px; }
+}
+
+/* Menú en una sola línea en pantallas intermedias */
+@media (min-width: 861px) and (max-width: 1020px) {
+  .site-header { gap: .6rem; padding-left: 1rem; padding-right: 1rem; }
+  .brand { flex-shrink: 0; }
+  .site-nav { flex-wrap: nowrap; gap: .25rem; }
+  .site-nav a { font-size: .8rem; padding: .45rem .6rem; }
 }
 
 /* Mobile landscape */
