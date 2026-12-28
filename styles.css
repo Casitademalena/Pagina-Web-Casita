@@ -222,9 +222,7 @@ body {
   display: block;
   border-radius: 20px;
   box-shadow: var(--shadow);
-  transition: transform .2s;
 }
-.promo-banner:hover img { transform: translateY(-2px); }
 @media (max-width: 600px) {
   .promo-banner { padding: .6rem; }
   .promo-banner img { border-radius: 12px; }
@@ -232,7 +230,7 @@ body {
 
 /* Variante compacta (sí fija 200px): llena el ancho
    pero recorta arriba/abajo. Actívala con class="is-compact"
-   en el <a class="promo-banner"> si la prefieres. */
+   en el <div class="promo-banner"> si la prefieres. */
 .promo-banner.is-compact {
   height: 200px;
 }
@@ -664,9 +662,7 @@ body {
   border-radius: var(--r-md);
   overflow: hidden;
   box-shadow: var(--shadow-lg);
-  transition: transform .3s;
 }
-.matriculas-poster:hover { transform: scale(1.02) rotate(.4deg); }
 .matriculas-poster img {
   width: 100%;
   max-height: 540px;
